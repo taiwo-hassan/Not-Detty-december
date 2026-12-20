@@ -1,5 +1,5 @@
 import random
-number=10
+number=36_000_000
 array=[2,3,4,5,6,7,8,9,10,11,12]
 number2=0
 number3=0
