@@ -16,15 +16,19 @@ String choice;
 int stopper=1;
 String charac;
 int input=0;
+int winX=0;
+int winO=0;
 while(stopper <= 9) {
 if (stopper % 2!=0) {
 System.out.println("Player X, select a position (1-9): ");
  choice=tic.next();
-charac="X"; }
+charac="X";
+winX++;}
 else {
 System.out.println("Player O, select a position (1-9): ");
  choice=tic.next();
-charac="O";}
+charac="O";
+winO++;}
 
 switch(choice) {
 case "1" :case "2" : case"3" : input = 0;
@@ -60,6 +64,36 @@ System.out.println();
 System.out.println();
 }
 
+
+if(winX>=3) {
+int win=0;
+for (int horizontal=0;horizontal< 3;horizontal++) {
+win=0;
+for(int counter3=0;counter3 < 3 ;counter3++){
+if(array[horizontal][counter3]=="X") {
+win++;}
+}
+if(win==3) {System.out.println("YOU WIN");  break;}
+}
+if(win==3) {  break;}
+
+
+}
+
+if(winO>=3) {
+int wino=0;
+for (int horizonta=0;horizonta < 3;horizonta++) {
+wino=0;
+for(int counter4=0;counter4 < 3 ;counter4++){
+if(array[horizonta][counter4]=="O") {
+wino++;}
+}
+if(wino==3) {System.out.println("YOU WIN");  break;}
+}
+if(wino==3) {  break;}
+
+
+}
 stopper++;
 }
 
