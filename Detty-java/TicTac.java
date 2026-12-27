@@ -64,7 +64,7 @@ System.out.println();
 System.out.println();
 }
 
-
+//horizontal win
 if(winX>=3) {
 int win=0;
 for (int horizontal=0;horizontal< 3;horizontal++) {
@@ -91,9 +91,19 @@ wino++;}
 if(wino==3) {System.out.println("YOU WIN");  break;}
 }
 if(wino==3) {  break;}
-
-
 }
+//diagonal win
+if(array[0][0]=="X" && array[1][1]=="X" && array[2][2]=="X"){
+System.out.println("YOU WIN");  break;}
+
+if(array[0][0]=="O" && array[1][1]=="O" && array[2][2]=="O"){
+System.out.println("YOU WIN");  break;}
+
+if(array[0][2]=="X" && array[1][1]=="X" && array[2][0]=="X"){
+System.out.println("YOU WIN");  break;}
+
+if(array[0][2]=="O" && array[1][1]=="O" && array[2][0]=="O"){
+System.out.println("YOU WIN");  break;}
 stopper++;
 }
 
